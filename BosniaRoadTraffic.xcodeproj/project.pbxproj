@@ -3,41 +3,44 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A30000000000000000000001 /* RxSwift in Frameworks */ = {isa = PBXBuildFile; productRef = A20000000000000000000001 /* RxSwift */; };
-		A30000000000000000000002 /* RxCocoa in Frameworks */ = {isa = PBXBuildFile; productRef = A20000000000000000000002 /* RxCocoa */; };
-		A30000000000000000000003 /* RxDataSources in Frameworks */ = {isa = PBXBuildFile; productRef = A20000000000000000000003 /* RxDataSources */; };
 		A30000000000000000000004 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = A20000000000000000000004 /* FirebaseCore */; };
 		A30000000000000000000005 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = A20000000000000000000005 /* FirebaseFirestore */; };
 		A30000000000000000000006 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = A20000000000000000000006 /* FirebaseAnalytics */; };
+		B10000000000000000000004 /* ViewInspector in Frameworks */ = {isa = PBXBuildFile; productRef = B10000000000000000000005 /* ViewInspector */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B10000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 39BB0B6925A22222000F3E65 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 39BB0B7025A22222000F3E65;
+			remoteInfo = BosniaRoadTraffic;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		39BB0B7125A22222000F3E65 /* Bosnia Road Traffic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Bosnia Road Traffic.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000003 /* BosniaRoadTrafficTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BosniaRoadTrafficTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		A400000000000000000000BB /* Exceptions for "BosniaRoadTraffic" folder in "BosniaRoadTraffic" target */ = {
+		A400000000000000000000BB /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				AppBackground/Info.plist,
+				App/Info.plist,
 			);
 			target = 39BB0B7025A22222000F3E65 /* BosniaRoadTraffic */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		A400000000000000000000AA /* BosniaRoadTraffic */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				A400000000000000000000BB /* Exceptions for "BosniaRoadTraffic" folder in "BosniaRoadTraffic" target */,
-			);
-			path = BosniaRoadTraffic;
-			sourceTree = "<group>";
-		};
+		A400000000000000000000AA /* BosniaRoadTraffic */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (A400000000000000000000BB /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = BosniaRoadTraffic; sourceTree = "<group>"; };
+		B10000000000000000000006 /* BosniaRoadTrafficTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = BosniaRoadTrafficTests; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -45,12 +48,17 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A30000000000000000000001 /* RxSwift in Frameworks */,
-				A30000000000000000000002 /* RxCocoa in Frameworks */,
-				A30000000000000000000003 /* RxDataSources in Frameworks */,
 				A30000000000000000000004 /* FirebaseCore in Frameworks */,
 				A30000000000000000000005 /* FirebaseFirestore in Frameworks */,
 				A30000000000000000000006 /* FirebaseAnalytics in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B10000000000000000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B10000000000000000000004 /* ViewInspector in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -61,6 +69,7 @@
 			isa = PBXGroup;
 			children = (
 				A400000000000000000000AA /* BosniaRoadTraffic */,
+				B10000000000000000000006 /* BosniaRoadTrafficTests */,
 				39BB0B7225A22222000F3E65 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -69,6 +78,7 @@
 			isa = PBXGroup;
 			children = (
 				39BB0B7125A22222000F3E65 /* Bosnia Road Traffic.app */,
+				B10000000000000000000003 /* BosniaRoadTrafficTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -93,9 +103,6 @@
 			);
 			name = BosniaRoadTraffic;
 			packageProductDependencies = (
-				A20000000000000000000001 /* RxSwift */,
-				A20000000000000000000002 /* RxCocoa */,
-				A20000000000000000000003 /* RxDataSources */,
 				A20000000000000000000004 /* FirebaseCore */,
 				A20000000000000000000005 /* FirebaseFirestore */,
 				A20000000000000000000006 /* FirebaseAnalytics */,
@@ -103,6 +110,30 @@
 			productName = BosniaRoadConditionsApp;
 			productReference = 39BB0B7125A22222000F3E65 /* Bosnia Road Traffic.app */;
 			productType = "com.apple.product-type.application";
+		};
+		B10000000000000000000008 /* BosniaRoadTrafficTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B1000000000000000000000D /* Build configuration list for PBXNativeTarget "BosniaRoadTrafficTests" */;
+			buildPhases = (
+				B1000000000000000000000A /* Sources */,
+				B10000000000000000000007 /* Frameworks */,
+				B10000000000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B10000000000000000000002 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B10000000000000000000006 /* BosniaRoadTrafficTests */,
+			);
+			name = BosniaRoadTrafficTests;
+			packageProductDependencies = (
+				B10000000000000000000005 /* ViewInspector */,
+			);
+			productName = BosniaRoadTrafficTests;
+			productReference = B10000000000000000000003 /* BosniaRoadTrafficTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
@@ -117,6 +148,9 @@
 				TargetAttributes = {
 					39BB0B7025A22222000F3E65 = {
 						CreatedOnToolsVersion = 12.2;
+					};
+					B10000000000000000000008 = {
+						TestTargetID = 39BB0B7025A22222000F3E65;
 					};
 				};
 			};
@@ -134,21 +168,28 @@
 			);
 			mainGroup = 39BB0B6825A22222000F3E65;
 			packageReferences = (
-				A10000000000000000000001 /* XCRemoteSwiftPackageReference "RxSwift" */,
-				A10000000000000000000002 /* XCRemoteSwiftPackageReference "RxDataSources" */,
 				A10000000000000000000003 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				B1000000000000000000000E /* XCRemoteSwiftPackageReference "ViewInspector" */,
 			);
 			productRefGroup = 39BB0B7225A22222000F3E65 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				39BB0B7025A22222000F3E65 /* BosniaRoadTraffic */,
+				B10000000000000000000008 /* BosniaRoadTrafficTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		39BB0B6F25A22222000F3E65 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B10000000000000000000009 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -165,7 +206,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B1000000000000000000000A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B10000000000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 39BB0B7025A22222000F3E65 /* BosniaRoadTraffic */;
+			targetProxy = B10000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		39BB0B8625A22222000F3E65 /* Debug */ = {
@@ -220,7 +276,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -276,7 +332,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -293,8 +349,8 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = N79B4JKWQG;
-				INFOPLIST_FILE = BosniaRoadTraffic/AppBackground/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				INFOPLIST_FILE = BosniaRoadTraffic/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -313,8 +369,8 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = N79B4JKWQG;
-				INFOPLIST_FILE = BosniaRoadTraffic/AppBackground/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				INFOPLIST_FILE = BosniaRoadTraffic/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -323,6 +379,44 @@
 				PRODUCT_NAME = "Bosnia Road Traffic";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B1000000000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N79B4JKWQG;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bosniaroadtraffic.bosniaroadtrafficTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Bosnia Road Traffic.app/Bosnia Road Traffic";
+			};
+			name = Debug;
+		};
+		B1000000000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N79B4JKWQG;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bosniaroadtraffic.bosniaroadtrafficTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Bosnia Road Traffic.app/Bosnia Road Traffic";
 			};
 			name = Release;
 		};
@@ -347,25 +441,18 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		B1000000000000000000000D /* Build configuration list for PBXNativeTarget "BosniaRoadTrafficTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1000000000000000000000B /* Debug */,
+				B1000000000000000000000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		A10000000000000000000001 /* XCRemoteSwiftPackageReference "RxSwift" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/ReactiveX/RxSwift.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 6.8.0;
-			};
-		};
-		A10000000000000000000002 /* XCRemoteSwiftPackageReference "RxDataSources" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/RxSwiftCommunity/RxDataSources.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 5.0.0;
-			};
-		};
 		A10000000000000000000003 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
@@ -374,24 +461,17 @@
 				minimumVersion = 11.7.0;
 			};
 		};
+		B1000000000000000000000E /* XCRemoteSwiftPackageReference "ViewInspector" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/nalexn/ViewInspector";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.10.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		A20000000000000000000001 /* RxSwift */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = A10000000000000000000001 /* XCRemoteSwiftPackageReference "RxSwift" */;
-			productName = RxSwift;
-		};
-		A20000000000000000000002 /* RxCocoa */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = A10000000000000000000001 /* XCRemoteSwiftPackageReference "RxSwift" */;
-			productName = RxCocoa;
-		};
-		A20000000000000000000003 /* RxDataSources */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = A10000000000000000000002 /* XCRemoteSwiftPackageReference "RxDataSources" */;
-			productName = RxDataSources;
-		};
 		A20000000000000000000004 /* FirebaseCore */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = A10000000000000000000003 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
@@ -406,6 +486,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = A10000000000000000000003 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseAnalytics;
+		};
+		B10000000000000000000005 /* ViewInspector */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B1000000000000000000000E /* XCRemoteSwiftPackageReference "ViewInspector" */;
+			productName = ViewInspector;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
