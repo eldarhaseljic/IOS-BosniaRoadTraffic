@@ -1,0 +1,10 @@
+{
+  "name": "bosnia-road-traffic-firebase-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Helper scripts that fill and clean the Firestore database of Bosnia Road Traffic",
+  "dependencies": {
+    "date-and-time": "^1.0.0",
+    "firebase": "^8.6.1"
+  }
+}
